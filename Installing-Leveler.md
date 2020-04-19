@@ -10,7 +10,7 @@ For Leveler, you will need MongoDB. To install MongoDB for your OS, please refer
 * [Windows](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-windows/)
 
 **Note**: Red *had* its own MongoDB config driver. Leveler is not related to this config driver, and works directly with MongoDB.
-### SciPy
+## SciPy
 [**SciPy**](https://www.scipy.org/index.html) lib is used for auto-color feature, which allows set colors for elements of ranks/profile/etc images based on background images.
 
 This is *not required*, but to use auto-color feature, you need to install scipy.
