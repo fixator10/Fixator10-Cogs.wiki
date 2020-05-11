@@ -35,7 +35,7 @@ Now, we are ready to install Leveler itself.
 ### My bot throws error on load, something related to `pillow`
 Seems like you have corrupted or incorrect pillow installation
 1. Shutdown your bot
-2. Activate your bot's venv <sup>[win](https://red-discordbot.readthedocs.io/en/latest/install_windows.html#creating-a-virtual-environment) | [linux](https://red-discordbot.readthedocs.io/en/latest/install_linux_mac.html#creating-a-virtual-environment)</sup>
+2. Activate your bot's venv <sup>[win](https://red-discordbot.readthedocs.io/en/stable/install_windows.html#creating-a-virtual-environment) | [linux](https://red-discordbot.readthedocs.io/en/stable/install_linux_mac.html#creating-a-virtual-environment)</sup>
 3. Run the following commands in order, one after another:
 	1. `pip uninstall pillow`
 	2. `pip uninstall PIL`
