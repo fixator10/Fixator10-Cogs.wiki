@@ -1,1 +1,1 @@
-Welcome to the Fixator10-Cogs wiki!
+# **[HOW TO INSTALL LEVELER?](https://github.com/fixator10/Fixator10-Cogs/wiki/Installing-Leveler)**
