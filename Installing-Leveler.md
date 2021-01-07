@@ -1,13 +1,13 @@
 ## Installation of MongoDB
 For Leveler, you will need MongoDB. To install MongoDB for your OS, please refer to one of next manuals:
 * Linux
-  * [Red Hat](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-red-hat/)
-  * [Ubuntu](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-ubuntu/)
-  * [Debian](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-debian/)
-  * [SUSE](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-suse/)
-  * [Amazon](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-amazon/)
-* [macOS](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-os-x/)
-* [Windows](https://docs.mongodb.com/v4.2/tutorial/install-mongodb-on-windows/)
+  * [Red Hat](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/)
+  * [Ubuntu](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+  * [Debian](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-debian/)
+  * [SUSE](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-suse/)
+  * [Amazon](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-amazon/)
+* [macOS](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+* [Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
 
 **Note**: Red *had* its own MongoDB config driver. Leveler is not related to this config driver, and works directly with MongoDB.
 ## SciPy
