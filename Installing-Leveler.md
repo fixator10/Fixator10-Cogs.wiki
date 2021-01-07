@@ -1,6 +1,6 @@
 ## Installation of MongoDB
 For Leveler, you will need MongoDB. To install MongoDB for your OS, please refer to one of next manuals:
-* Linux
+* [Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
   * [Red Hat](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/)
   * [Ubuntu](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
   * [Debian](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-debian/)
