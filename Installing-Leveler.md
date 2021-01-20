@@ -1,5 +1,7 @@
 ## Installation of MongoDB
-For Leveler, you will need MongoDB. To install MongoDB for your OS, please refer to one of next manuals:
+For Leveler, you will need MongoDB. 
+### Selfhosted
+To install MongoDB for your OS, please refer to one of next manuals:
 * [Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
   * [Red Hat](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/)
   * [Ubuntu](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
@@ -10,6 +12,22 @@ For Leveler, you will need MongoDB. To install MongoDB for your OS, please refer
 * [Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
 
 **Note**: Red *had* its own MongoDB config driver. Leveler is not related to this config driver, and works directly with MongoDB.
+
+<!--### Alternative: MongoDB Cloud
+Alternatively, you can get hosted instance of MongoDB on [MongoDB Cloud](https://www.mongodb.com/cloud).
+
+To use MongoDB Cloud: <sub>`[p]` is your prefix</sub>
+1. Use command `[p]pipinstall dnspython` to install dependency that required for MongoDB cloud URLs connection.
+2. Restart your bot.
+3. Get your URL:
+   1. Press "Connect" on your created Cluster.
+   2. Select "Connect your application".
+   3. Select driver "Python" and version "3.6 or later"
+   4. Copy connection string from "Add your connection string into your application code"
+4. Set your URL:
+   1. 
+   -->
+
 ## SciPy
 [**SciPy**](https://www.scipy.org/index.html) lib is used for auto-color feature, which allows set colors for elements of ranks/profile/etc images based on background images.
 
