@@ -26,6 +26,7 @@ To use MongoDB Cloud: <sub>`[p]` is your prefix</sub>
    4. Copy your URL from `Use this connection string in your application:` field
       1. You need only URL, e.g.: `mongodb+srv://cluster42.red13.mongodb.net`
 4. Use URL you copied as `host` setting: `[p]levelerset host mongodb+srv://cluster42.red13.mongodb.net`
+   1. Don't forget to setup your credentials via `[p]levelerset credentials <login> <password>`
 
 ## SciPy
 [**SciPy**](https://www.scipy.org/index.html) lib is used for auto-color feature, which allows set colors for elements of ranks/profile/etc images based on background images.
