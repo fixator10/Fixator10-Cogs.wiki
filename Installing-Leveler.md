@@ -34,7 +34,7 @@ To use MongoDB Cloud: <sub>`[p]` is your prefix</sub>
 This is *not required*, but to use auto-color feature, you need to install scipy.
 
 1. Activate your bot's venv <sup>[win](https://red-discordbot.readthedocs.io/en/latest/install_windows.html#creating-a-virtual-environment) | [linux](https://red-discordbot.readthedocs.io/en/latest/install_linux_mac.html#creating-a-virtual-environment)</sup>
-2. [Install SciPy](https://www.scipy.org/install.html#installing-via-pip): `python -m pip install -U --force-reinstall numpy scipy matplotlib ipython jupyter pandas sympy nose`
+2. [Install SciPy](https://www.scipy.org/install.html#installing-via-pip): `python -m pip install -U numpy scipy`
 3. Restart your bot
 
 ## Installing Leveler
