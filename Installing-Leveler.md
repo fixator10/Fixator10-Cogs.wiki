@@ -21,7 +21,7 @@ To use MongoDB Cloud: <sub>`[p]` is your prefix</sub>
 2. Restart your bot.
 3. Get your URL:
    1. Press "Connect" on your created Cluster.
-   2. Setup connection security, if didn't that yet.
+   2. Setup connection security, if you have not done this yet
    3. On "Choose a connection method" select "Connect with the mongo shell".
    4. Copy your URL from `Use this connection string in your application:` field
       1. You need only URL, e.g.: `mongodb+srv://cluster42.red13.mongodb.net`
