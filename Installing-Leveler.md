@@ -41,7 +41,7 @@ This is *not required*, but to use auto-color feature, you need to install scipy
 Now, we are ready to install Leveler itself.
 
 <sub>`[p]` is your prefix</sub>
-1. Load Red's "downloader" cog, if not yet
+1. Load Red's "downloader" cog with `[p]load downloader`, if you haven't loaded it yet.
 2. Use command `[p]repo add Fixator10-Cogs https://github.com/fixator10/Fixator10-Cogs V3`
 3. Wait for download
 4. Use command `[p]cog install Fixator10-Cogs leveler`
