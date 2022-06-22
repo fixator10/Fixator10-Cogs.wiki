@@ -24,7 +24,7 @@ To use MongoDB Cloud: <sub>`[p]` is your prefix</sub>
    2. Setup connection security, if you have not done this yet
    3. On "Choose a connection method" select "Connect with the mongo shell".
    4. Copy your URL from `Use this connection string in your application:` field
-      1. You need only `proto://`+`domain.tld`, e.g.: `mongodb+srv://cluster42.red13.mongodb.net`
+      1. You need only `proto://` & `domain.tld`, e.g.: `mongodb+srv://cluster42.red13.mongodb.net`
 4. Use URL you copied as `host` setting: `[p]levelerset host mongodb+srv://cluster42.red13.mongodb.net`
    1. Don't forget to setup your credentials via `[p]levelerset credentials <login> <password>`
 
